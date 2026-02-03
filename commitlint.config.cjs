@@ -1,0 +1,30 @@
+module.exports = {
+  extends: ["@commitlint/config-conventional"],
+  rules: {
+    "header-max-length": [2, "always", 200],
+    "scope-enum": [
+      2,
+      "always",
+      [
+        "api",
+        "web",
+        "mobile",
+        "docs",
+        "ui",
+        "supabase",
+        "graphql",
+        "config",
+        "repo",
+      ],
+    ],
+    "scope-empty": [0],
+    "scope-case": [2, "always", "lower-case"],
+    "subject-empty": [2, "never"],
+    "subject-case": [2, "never", ["upper-case", "pascal-case", "start-case"]],
+    "subject-full-stop": [0, "never"],
+    "type-case": [2, "always", "lower-case"],
+    "type-empty": [2, "never"],
+    "body-max-line-length": [2, "always", 200],
+    "footer-max-line-length": [2, "always", 200],
+  },
+};

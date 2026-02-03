@@ -1,0 +1,9 @@
+{
+  "version": "1",
+  "name": "Bruno - Smart Finance",
+  "type": "collection",
+  "ignore": [
+    "node_modules",
+    ".git"
+  ]
+}

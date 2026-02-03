@@ -1,0 +1,16 @@
+node_modules
+.turbo
+.next
+dist
+build
+.env
+.env.*
+.expo
+.expo-shared
+.DS_Store
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+*.log
+.pytest_cache
